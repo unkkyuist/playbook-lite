@@ -5,6 +5,7 @@
   "author": {
     "name": "unkkyuist"
   },
+  "license": "MIT",
   "homepage": "https://github.com/unkkyuist/playbook-lite",
   "repository": "https://github.com/unkkyuist/playbook-lite",
   "keywords": ["playbook", "ledger", "agents-md", "ontology", "workflow", "project-memory"]

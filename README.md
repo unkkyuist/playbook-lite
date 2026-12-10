@@ -157,6 +157,7 @@ Feedback from real use is the most useful contribution. If the loop got in your 
 ```text
 .
 ├── README.md
+├── LICENSE
 ├── docs/
 │   └── EVIDENCE.md                  how the skill was tested and what was found
 ├── dist/
@@ -182,4 +183,4 @@ PlayBook Lite is a files-only distillation of a larger private workflow built ar
 
 ## Licence
 
-No licence has been chosen yet. Until one is added, the default copyright terms apply: you may read the files, but ask before reusing them.
+MIT. See [LICENSE](LICENSE). The templates are meant to be copied into your repository and changed to fit it.
