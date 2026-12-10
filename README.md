@@ -6,6 +6,12 @@ AI coding sessions start from zero. Each one re-reads the project, re-decides th
 
 There is no server, database, executable or network call. The skill is text. Git is the audit trail.
 
+<p align="center">
+  <img src="docs/workflow.svg" alt="PlayBook Lite working loop: a session reads the ledger files first, follows eight steps, writes back to the ledger at steps 2, 4 and 5, and the next session starts again from the ledger." width="680">
+</p>
+
+Each session reads the ledger before it touches code and writes back to it before it tests, so the next session, or the next person, picks up from the same place.
+
 ## Contents
 
 - [Purpose](#purpose)
@@ -159,7 +165,8 @@ Feedback from real use is the most useful contribution. If the loop got in your 
 ├── README.md
 ├── LICENSE
 ├── docs/
-│   └── EVIDENCE.md                  how the skill was tested and what was found
+│   ├── EVIDENCE.md                  how the skill was tested and what was found
+│   └── workflow.svg                 the working loop diagram shown above
 ├── dist/
 │   └── playbook-lite.skill          packaged skill for upload
 ├── .claude-plugin/                  plugin and marketplace manifests for Claude Code
