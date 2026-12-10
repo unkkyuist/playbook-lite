@@ -19,6 +19,7 @@ Each session reads the ledger before it touches code and writes back to it befor
 - [Install](#install)
 - [How it works](#how-it-works)
 - [Growing into an ontology engine](#growing-into-an-ontology-engine)
+- [Recommended next step: a local MCP server per person](#recommended-next-step-a-local-mcp-server-per-person)
 - [What has been tested](#what-has-been-tested)
 - [Direction](#direction)
 - [Repository layout](#repository-layout)
@@ -128,6 +129,29 @@ It then walks through an interview to design the schema with the team, the data 
 
 Start at the lowest stage that solves your problem. Each stage is useful on its own.
 
+## Recommended next step: a local MCP server per person
+
+If this workflow proves itself on your project, the recommendation is to go one step further: **give each person's assistant a small local MCP server, and let it manage the ontology through that server while it works.** This is how the workflow PlayBook Lite was distilled from runs day to day. The files-only version exists because many teams cannot start there.
+
+What it adds over files and commands:
+
+- **The rules travel with the tools.** Each tool's description states its contract, so Claude, Codex and any other assistant that connects follow the same rules.
+- **Bookkeeping becomes automatic.** Saving a task or decision updates the ontology in the same step.
+- **Writes are guarded in one place.** Actor, reason, revision checks and the `proposed`-only rule are enforced by the server.
+- **Two sessions cannot silently overwrite each other.**
+
+What it does not change: the repository stays the source of truth, and `proposed` still becomes `accepted` only in review. The server runs on each person's own machine over standard input and output, opens no network port, and keeps only personal working state outside the repository.
+
+Two cautions. A server is software, so unlike the rest of this skill it needs whatever approval your organization requires. And it does not create the habit of keeping a ledger; it only removes friction from a habit that already exists.
+
+The skill includes a guide for this step, [`references/local-mcp-server.md`](skills/playbook-lite/references/local-mcp-server.md). Like the engine guide, it is a specification your team builds from, not code. It covers:
+
+- when the step is worth taking
+- the tool surface (`context`, `brief`, `search`, `reference`, `ask`, `glossary`, `graph`, `lookup`, `extract`, `ingest`, `save`, `usage`, `rebuild`) and what is deliberately left out
+- a thirteen-point write contract
+- the fuller schema that the two source systems track: record kinds, source types, the types, fields and relations a long-running project ontology grew beyond the starter eight
+- a build order that starts with a read-only server
+
 ## What has been tested
 
 The skill was run against a small sample project, with and without the skill, and the results were graded against written checks. Details are in [`docs/EVIDENCE.md`](docs/EVIDENCE.md), and the test cases are in [`skills/playbook-lite/evals`](skills/playbook-lite/evals).
@@ -139,6 +163,8 @@ What the tests support:
 - **The record is kept current.** A later session, given no skill, updated the ontology entries its change affected, committed on a branch, and re-ran the checks.
 
 What the tests do not support:
+
+- **The local MCP server guide.** It was added after the tests and has not been run through them. It describes how the source workflow operates, not something measured here.
 
 - **Fewer mistakes.** On the small sample project, a session in a bare repository avoided the same traps as one with the full ledger and ontology, because the knowledge was two short documents away. Whether the structure prevents mistakes in a large project, where a session cannot read everything, is not yet tested.
 - **Statistical confidence.** Each case was run once per configuration.
@@ -175,7 +201,8 @@ Feedback from real use is the most useful contribution. If the loop got in your 
         ├── SKILL.md                 instructions Claude reads
         ├── README.md                short guide shipped inside the package
         ├── references/
-        │   └── ontology-engine.md   ontology engine design guide
+        │   ├── ontology-engine.md   ontology engine design guide
+        │   └── local-mcp-server.md  next step: a local MCP server per person
         ├── assets/                  templates copied into your repository
         │   ├── AGENTS.md
         │   ├── CLAUDE.md

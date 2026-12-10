@@ -88,6 +88,12 @@ Two things to hold onto while doing it:
 
 If the repository already has an `ontology/` folder and an engine, use it as the repository's `AGENTS.md` describes: a brief at the start of the task, a fresh lookup immediately before any change that depends on a live value, and an ingest plus lint after the work.
 
+## The recommended next step: a local MCP server per person
+
+If the ledger and the engine have proved themselves on the project, the recommended next step is for each person's assistant to manage the ontology through a small local MCP server while it works, instead of through shell commands. Read `references/local-mcp-server.md` when the user asks what comes after the engine, asks about MCP, or wants their assistant to keep the ontology up to date by itself. It covers when the step is worth taking, the tool surface, the write contract, the fuller schema that long-running systems end up tracking, and a staged build order.
+
+Say two things plainly when recommending it. A server is software, so unlike the rest of this skill it needs whatever approval the organization requires. And it does not replace the files: the repository stays the source of truth, and acceptance of knowledge still happens in review.
+
 ## Keeping it readable
 
 When `TASKS.md` or `WORKLOG.md` passes a few hundred lines, move closed items to `playbook/archive/<year>.md`. Keep `DECISIONS.md` and `GLOSSARY.md` whole; they are the long-term memory and are searched, not read top to bottom.
