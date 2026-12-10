@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "note": "Starter schema. Add, rename or remove types and relations to fit the project. Fields listed under 'live' must never be stored; they are read from their real source by the lookup command.",
+  "statuses": ["observed", "proposed", "accepted", "superseded"],
+  "commonFields": ["id", "type", "name", "summary", "aliases", "status", "sources", "rels", "note"],
+  "required": ["id", "type", "name", "status", "sources"],
+  "types": {
+    "term":      { "idPattern": "^term:[a-z0-9][a-z0-9-]*$",          "fields": ["definition"] },
+    "component": { "idPattern": "^component:[a-z0-9][a-z0-9-]*$",     "fields": ["path", "owner"], "live": ["version"] },
+    "decision":  { "idPattern": "^decision:D-[0-9]{3,}$",             "fields": ["date", "decidedBy"] },
+    "rule":      { "idPattern": "^rule:[a-z0-9][a-z0-9-]*$",          "fields": ["origin", "severity"] },
+    "procedure": { "idPattern": "^procedure:[a-z0-9][a-z0-9-]*$",     "fields": ["kind", "steps"] },
+    "incident":  { "idPattern": "^incident:[0-9]{4}-[0-9]{2}-[a-z0-9-]+$", "fields": ["date", "impact"] },
+    "change":    { "idPattern": "^change:T-[0-9]{3,}$",               "fields": ["date", "evidence"] },
+    "doc":       { "idPattern": "^doc:[A-Za-z0-9_./-]+$",             "fields": ["path"] }
+  },
+  "enums": {
+    "rule.origin": ["policy", "incident", "feedback"],
+    "rule.severity": ["low", "medium", "high"],
+    "procedure.kind": ["preflight", "recipe", "runbook"]
+  },
+  "relations": {
+    "part-of":       { "inverse": "has-part" },
+    "depends-on":    { "inverse": "used-by" },
+    "applies-to":    { "inverse": "governed-by" },
+    "caused-by":     { "inverse": "led-to" },
+    "implements":    { "inverse": "implemented-by" },
+    "supersedes":    { "inverse": "superseded-by" },
+    "documented-in": { "inverse": "documents" },
+    "checks":        { "inverse": "checked-by" },
+    "same-as":       { "inverse": "same-as" }
+  }
+}

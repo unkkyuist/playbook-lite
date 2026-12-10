@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: setup-keeps-existing-agent-rules
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The playbook/ folder is created and filled. The existing AGENTS.md house rules (British spelling, Finance approval for zones.py, ticket-key commit messages, standard library only) all survive, with the workflow added alongside them instead of replacing them. The final report says how the existing rules were handled.

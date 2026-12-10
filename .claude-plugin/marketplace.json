@@ -1,0 +1,16 @@
+{
+  "name": "playbook-lite",
+  "metadata": {
+    "description": "PlayBook Lite: a files-only project ledger, working loop and ontology guide for AI coding agents."
+  },
+  "owner": {
+    "name": "unkkyuist"
+  },
+  "plugins": [
+    {
+      "name": "playbook-lite",
+      "source": "./",
+      "description": "A files-only project ledger and working loop for AI coding agents, with a guide for building your own project ontology engine."
+    }
+  ]
+}

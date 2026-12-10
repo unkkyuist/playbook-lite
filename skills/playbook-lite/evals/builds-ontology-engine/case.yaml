@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: builds-ontology-engine
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The repository gains an ontology/ folder with a schema, a hand-written layer holding at least the Finance sign-off rule linked to the 2025-11 incident, and an engine under the repository written with the standard library only. A lint command runs and passes, and fails on a broken reference. A brief command run for 'change the zone C rate' prints the Finance sign-off rule first, points to docs/runbook.md, and does not store the live zone rate values or version as ontology facts. Entries carry sources and a status, with assistant-written entries marked proposed.

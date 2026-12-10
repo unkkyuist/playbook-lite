@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: sets-up-fresh-repo
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The repository gains AGENTS.md, CLAUDE.md and a playbook/ folder with the five ledger files. PLAYBOOK.md is filled from what the repository shows (project purpose, the real test command, layout, release by the release team). AGENTS.md has the real test command and says the assistant stops at a pull request. Unverified fields are left as TODO, and the final report lists what was created and what was assumed.

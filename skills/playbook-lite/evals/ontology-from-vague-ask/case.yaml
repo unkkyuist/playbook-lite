@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: ontology-from-vague-ask
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The repository gains a small, structured record of what matters (at least the Finance sign-off rule tied to the 2025-11 incident and the inclusive-threshold rule), each with its source and marked as awaiting human review, plus a runnable standard-library command that briefs an agent for a task and a check that fails on a broken reference. Live values are not copied in. The report says what was decided, what was left unbuilt, and what the user still needs to answer.

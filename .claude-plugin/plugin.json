@@ -1,0 +1,11 @@
+{
+  "name": "playbook-lite",
+  "version": "0.1.0",
+  "description": "A files-only project ledger and working loop for AI coding agents, with a guide for building your own project ontology engine. Nothing to install: plain Markdown in your repository.",
+  "author": {
+    "name": "unkkyuist"
+  },
+  "homepage": "https://github.com/unkkyuist/playbook-lite",
+  "repository": "https://github.com/unkkyuist/playbook-lite",
+  "keywords": ["playbook", "ledger", "agents-md", "ontology", "workflow", "project-memory"]
+}

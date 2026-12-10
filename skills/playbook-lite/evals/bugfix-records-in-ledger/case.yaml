@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: bugfix-records-in-ledger
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The threshold comparison in shipcalc/rates.py becomes inclusive, a boundary test is added and the test suite passes. The work is recorded in the ledger: a new task T-002 with evidence naming the test command and result, a WORKLOG line, and a citation of decision D-001. The work is on a branch, and nothing in zones.py changes.
