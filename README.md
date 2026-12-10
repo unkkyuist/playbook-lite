@@ -188,6 +188,8 @@ Feedback from real use is the most useful contribution. If the loop got in your 
 
 PlayBook Lite is a files-only distillation of a larger private workflow built around a project ledger and two working ontology systems. The methods those systems converged on (look up live values, cite every source, keep inferred knowledge as a proposal, brief the agent with a small ordered pack) are what the ontology guide teaches.
 
+An earlier step in the same line of work is [Codex Procedural Harness](https://github.com/unkkyuist/CodexProceduralHarness) (June 2026), which covers how an agent verifies its work within one session. PlayBook Lite covers what the repository remembers between sessions. They can be used together.
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE). The templates are meant to be copied into your repository and changed to fit it.
