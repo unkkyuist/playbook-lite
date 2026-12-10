@@ -1,3 +1,5 @@
+**English** | [한국어](README.ko.md)
+
 # PlayBook Lite
 
 A skill for Claude that gives a repository a memory and a working routine, using nothing but Markdown files.
@@ -45,6 +47,7 @@ The value is meant to accumulate. One session that follows the loop is no better
 | `assets/CLAUDE.md` | A one-line pointer to `AGENTS.md` for Claude Code |
 | `assets/playbook/` | Five ledger templates: `PLAYBOOK.md`, `TASKS.md`, `DECISIONS.md`, `GLOSSARY.md`, `WORKLOG.md` |
 | `references/ontology-engine.md` | A design guide for building your own project ontology engine |
+| `references/local-mcp-server.md` | A guide for the step after that: a local MCP server per person |
 | `assets/ontology/schema.json` | A starter schema for that engine |
 
 Every file is human-readable. Read them before adopting, the way you would review any document that shapes how work is done.
@@ -165,7 +168,6 @@ What the tests support:
 What the tests do not support:
 
 - **The local MCP server guide.** It was added after the tests and has not been run through them. It describes how the source workflow operates, not something measured here.
-
 - **Fewer mistakes.** On the small sample project, a session in a bare repository avoided the same traps as one with the full ledger and ontology, because the knowledge was two short documents away. Whether the structure prevents mistakes in a large project, where a session cannot read everything, is not yet tested.
 - **Statistical confidence.** Each case was run once per configuration.
 
@@ -189,10 +191,12 @@ Feedback from real use is the most useful contribution. If the loop got in your 
 ```text
 .
 ├── README.md
+├── README.ko.md                     this page in Korean
 ├── LICENSE
 ├── docs/
 │   ├── EVIDENCE.md                  how the skill was tested and what was found
-│   └── workflow.svg                 the working loop diagram shown above
+│   ├── workflow.svg                 the working loop diagram shown above
+│   └── workflow.ko.svg              the same diagram with Korean labels
 ├── dist/
 │   └── playbook-lite.skill          packaged skill for upload
 ├── .claude-plugin/                  plugin and marketplace manifests for Claude Code

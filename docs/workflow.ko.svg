@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 720" width="680" height="720" role="img" aria-labelledby="t d" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">PlayBook Lite 작업 순서</title>
+<desc id="d">세션은 playbook 폴더가 있는지 확인하고, 없으면 설정을 먼저 한 뒤 여덟 단계를 따른다. 1단계에서 원장 파일을 읽고 2, 4, 5단계에서 원장에 쓰며, 다음 세션은 그 원장에서 다시 시작한다.</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#5F5E5A" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+<style>
+.bg{fill:#FFFFFF;stroke:#D3D1C7}
+.n{fill:#F1EFE8;stroke:#888780}
+.p{fill:#EEEDFE;stroke:#534AB7}
+.g{fill:#E1F5EE;stroke:#0F6E56}
+.a{stroke:#5F5E5A;stroke-width:1.5;fill:none}
+text{text-anchor:middle;dominant-baseline:central}
+.th{font-size:14px;font-weight:600;fill:#2C2C2A}
+.ts{font-size:12px;fill:#5F5E5A}
+.pt{fill:#3C3489}.ps{fill:#534AB7}
+.gt{fill:#085041}.gs{fill:#0F6E56}
+.l{text-anchor:start}
+</style>
+</defs>
+<rect class="bg" x="0.5" y="0.5" width="679" height="719" rx="12"/>
+
+<rect class="n" x="70" y="30" width="200" height="44" rx="8"/>
+<text class="th" x="170" y="52">세션 시작</text>
+<line class="a" x1="170" y1="74" x2="170" y2="98" marker-end="url(#arrow)"/>
+
+<rect class="n" x="50" y="104" width="240" height="56" rx="8"/>
+<text class="th" x="170" y="122">playbook/ 폴더가 있나?</text>
+<text class="ts" x="170" y="142">저장소 루트 확인</text>
+
+<text class="ts" x="345" y="120">없음</text>
+<line class="a" x1="296" y1="132" x2="394" y2="132" marker-end="url(#arrow)"/>
+<rect class="n" x="400" y="104" width="240" height="56" rx="8"/>
+<text class="th" x="520" y="122">설정 (처음 한 번)</text>
+<text class="ts" x="520" y="142">템플릿 복사, 확인한 것만 기입</text>
+<text class="ts l" x="530" y="178">생성</text>
+<line class="a" x1="520" y1="160" x2="520" y2="194" marker-end="url(#arrow)"/>
+<text class="ts l" x="180" y="178">있음</text>
+<line class="a" x1="170" y1="160" x2="170" y2="194" marker-end="url(#arrow)"/>
+
+<rect class="p" x="50" y="200" width="240" height="50" rx="8"/>
+<text class="th pt" x="170" y="216">1. 맥락 읽기</text>
+<text class="ts ps" x="170" y="235">원장부터 읽고 코드 보기</text>
+<rect class="p" x="50" y="264" width="240" height="50" rx="8"/>
+<text class="th pt" x="170" y="280">2. 계획 기록</text>
+<text class="ts ps" x="170" y="299">작업을 doing으로, 브랜치 생성</text>
+<rect class="p" x="50" y="328" width="240" height="50" rx="8"/>
+<text class="th pt" x="170" y="344">3. 구현</text>
+<text class="ts ps" x="170" y="363">요청에 맞는 최소 변경</text>
+<rect class="p" x="50" y="392" width="240" height="50" rx="8"/>
+<text class="th pt" x="170" y="408">4. 지식 갱신</text>
+<text class="ts ps" x="170" y="427">결정·용어를 proposed로</text>
+<rect class="p" x="50" y="456" width="240" height="50" rx="8"/>
+<text class="th pt" x="170" y="472">5. 기록</text>
+<text class="ts ps" x="170" y="491">끝낸 단계마다 한 줄</text>
+<rect class="p" x="50" y="520" width="240" height="50" rx="8"/>
+<text class="th pt" x="170" y="536">6. 테스트</text>
+<text class="ts ps" x="170" y="555">증거가 있어야 done</text>
+<rect class="p" x="50" y="584" width="240" height="50" rx="8"/>
+<text class="th pt" x="170" y="600">7. 배포</text>
+<text class="ts ps" x="170" y="619">커밋, 푸시, PR까지</text>
+<rect class="p" x="50" y="648" width="240" height="50" rx="8"/>
+<text class="th pt" x="170" y="664">8. 정리</text>
+<text class="ts ps" x="170" y="683">내가 만든 것만 삭제</text>
+
+<line class="a" x1="170" y1="250" x2="170" y2="260" marker-end="url(#arrow)"/>
+<line class="a" x1="170" y1="314" x2="170" y2="324" marker-end="url(#arrow)"/>
+<line class="a" x1="170" y1="378" x2="170" y2="388" marker-end="url(#arrow)"/>
+<line class="a" x1="170" y1="442" x2="170" y2="452" marker-end="url(#arrow)"/>
+<line class="a" x1="170" y1="506" x2="170" y2="516" marker-end="url(#arrow)"/>
+<line class="a" x1="170" y1="570" x2="170" y2="580" marker-end="url(#arrow)"/>
+<line class="a" x1="170" y1="634" x2="170" y2="644" marker-end="url(#arrow)"/>
+
+<rect class="n" x="400" y="200" width="240" height="318" rx="12"/>
+<text class="th" x="520" y="220">playbook/ 원장 파일</text>
+<rect class="g" x="416" y="240" width="208" height="48" rx="6"/>
+<text class="th gt" x="520" y="255">PLAYBOOK.md</text>
+<text class="ts gs" x="520" y="274">개요와 다음 할 일</text>
+<rect class="g" x="416" y="294" width="208" height="48" rx="6"/>
+<text class="th gt" x="520" y="309">TASKS.md</text>
+<text class="ts gs" x="520" y="328">진행 중인 작업</text>
+<rect class="g" x="416" y="348" width="208" height="48" rx="6"/>
+<text class="th gt" x="520" y="363">DECISIONS.md</text>
+<text class="ts gs" x="520" y="382">왜 그렇게 정했는지</text>
+<rect class="g" x="416" y="402" width="208" height="48" rx="6"/>
+<text class="th gt" x="520" y="417">GLOSSARY.md</text>
+<text class="ts gs" x="520" y="436">용어와 관계</text>
+<rect class="g" x="416" y="456" width="208" height="48" rx="6"/>
+<text class="th gt" x="520" y="471">WORKLOG.md</text>
+<text class="ts gs" x="520" y="490">한 일의 기록</text>
+
+<text class="ts" x="345" y="213">읽기</text>
+<line class="a" x1="394" y1="225" x2="296" y2="225" marker-end="url(#arrow)"/>
+<text class="ts" x="345" y="277">쓰기</text>
+<line class="a" x1="296" y1="289" x2="394" y2="289" marker-end="url(#arrow)"/>
+<text class="ts" x="345" y="405">쓰기</text>
+<line class="a" x1="296" y1="417" x2="394" y2="417" marker-end="url(#arrow)"/>
+<text class="ts" x="345" y="469">쓰기</text>
+<line class="a" x1="296" y1="481" x2="394" y2="481" marker-end="url(#arrow)"/>
+
+<line class="a" x1="520" y1="518" x2="520" y2="578" marker-end="url(#arrow)"/>
+<rect class="n" x="400" y="584" width="240" height="56" rx="8"/>
+<text class="th" x="520" y="602">다음 세션</text>
+<text class="ts" x="520" y="622">이 원장에서 다시 시작</text>
+</svg>
